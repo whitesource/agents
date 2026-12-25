@@ -144,7 +144,7 @@ public final class HintUtils {
         return hints;
     }
 
-    // Get the signature from file by execute process from power shell
+    // Get the signature from file by executing a PowerShell command
     private static String executePowerShellCommand(String command) {
         try {
             String[] commandList = {POWER_SHELL, POWER_SHELL_COMMAND, command};
