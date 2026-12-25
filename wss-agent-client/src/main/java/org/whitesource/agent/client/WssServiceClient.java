@@ -38,7 +38,7 @@ public interface WssServiceClient {
     UpdateInventoryResult updateInventory(UpdateInventoryRequest request) throws WssServiceException;
 
     /**
-     * The method call the White Source service for checking policies application.
+     * The method calls the White Source service for checking policies application.
      *
      * @param request Check Policies request.
      * @return Check Policies result.
@@ -48,7 +48,7 @@ public interface WssServiceClient {
     CheckPoliciesResult checkPolicies(CheckPoliciesRequest request) throws WssServiceException;
 
     /**
-     * The method call the White Source service for checking policies application.
+     * The method calls the White Source service for checking policies application.
      *
      * @param request Check Policies request.
      * @return Check Policies result.
@@ -63,7 +63,7 @@ public interface WssServiceClient {
     AsyncCheckPolicyComplianceResponseResult asyncCheckPolicyComplianceResponse(AsyncCheckPolicyComplianceResponseRequest request) throws WssServiceException;
 
     /**
-     * The method call the White Source service for getting additional dependency data.
+     * The method calls the White Source service for getting additional dependency data.
      *
      * @param request Get Dependency Data request.
      * @return Get Dependency Data result.
@@ -72,7 +72,7 @@ public interface WssServiceClient {
     GetDependencyDataResult getDependencyData(GetDependencyDataRequest request) throws WssServiceException;
 
     /**
-     * The method close all connections and release resources.
+     * The method closes all connections and releases resources.
      * No communication can be done on this client after the method is invoked.
      */
 
@@ -86,7 +86,7 @@ public interface WssServiceClient {
     SummaryScanResult summaryScan(SummaryScanRequest request) throws WssServiceException;
 
     /**
-     * The method calls the White Source service for check vulnerabilities.
+     * The method calls the White Source service for checking vulnerabilities.
      *
      * @param request Check vulnerabilities request.
      * @return Vulnerabilities report result.
@@ -95,7 +95,7 @@ public interface WssServiceClient {
     CheckVulnerabilitiesResult checkVulnerabilities(CheckVulnerabilitiesRequest request) throws WssServiceException;
 
     /**
-     * The method calls the White Source service for check vulnerabilities.
+     * The method calls the White Source service for getting the plugin configuration.
      *
      * @param request plugin configuration request.
      * @return ConfigurationResult user configuration on the server.
@@ -169,7 +169,7 @@ public interface WssServiceClient {
 
 
     /**
-     * The method configure the client to use a proxy specified by the given parameters.
+     * The method configures the client to use a proxy specified by the given parameters.
      *
      * @param host     Proxy host address.
      * @param port     Proxy port.
@@ -179,7 +179,7 @@ public interface WssServiceClient {
     void setProxy(String host, int port, String username, String password);
 
     /**
-     * The method adjust the connection timeout limit to White Source servers.
+     * The method adjusts the connection timeout limit to White Source servers.
      *
      * @param timeout In milliseconds.
      */
@@ -193,7 +193,7 @@ public interface WssServiceClient {
     void setHeaders(Map<String, String> headers);
 
     /**
-     * @return the customer headers configured for this client
+     * @return the custom headers configured for this client
      */
     Map<String, String> getHeaders();
 
